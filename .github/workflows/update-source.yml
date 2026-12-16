@@ -1,1 +1,71 @@
+name: Update AltStore Source
 
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  update-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update source.json
+        run: |
+          python3 - << 'EOF'
+          import json, os, sys
+          from datetime import datetime, timezone
+
+          with open(os.environ["GITHUB_EVENT_PATH"], "r", encoding="utf-8") as f:
+              event = json.load(f)
+
+          release = event["release"]
+          tag = release["tag_name"].lstrip("vV")
+          date = release.get("published_at") or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          notes = release.get("body") or f"Release {tag}"
+
+          ipa_asset = next(
+              (a for a in release.get("assets", []) if a["name"].lower().endswith(".ipa")),
+              None,
+          )
+          if not ipa_asset:
+              print("No .ipa file found in this release.")
+              sys.exit(1)
+
+          new_version = {
+              "version": tag,
+              "date": date,
+              "localizedDescription": notes,
+              "downloadURL": ipa_asset["browser_download_url"],
+              "size": ipa_asset["size"],
+          }
+
+          with open("source.json", "r", encoding="utf-8") as f:
+              source = json.load(f)
+
+          app = source["apps"][0]
+          versions = [v for v in app.get("versions", []) if v.get("version") != tag]
+          versions.insert(0, new_version)
+          app["versions"] = versions
+          app["version"] = tag
+          app["versionDate"] = date
+          app["versionDescription"] = notes
+          app["downloadURL"] = ipa_asset["browser_download_url"]
+          app["size"] = ipa_asset["size"]
+
+          with open("source.json", "w", encoding="utf-8") as f:
+              json.dump(source, f, indent=2, ensure_ascii=False)
+              f.write("\n")
+          EOF
+
+      - name: Commit and push updated source.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source.json
+          git diff --staged --quiet || git commit -m "Update source.json for release ${{ github.event.release.tag_name }}"
+          git push
