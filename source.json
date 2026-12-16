@@ -11,7 +11,20 @@
       "localizedDescription": "Offline-first study tracker and focus companion.",
       "iconURL": "https://study-tracker-904.pages.dev/image.png",
       "tintColor": "#4A90E2",
-      "versions": []
+      "versions": [
+        {
+          "version": "200.0.22",
+          "date": "2026-12-16T09:15:01Z",
+          "localizedDescription": "Update ios-ipa.yml",
+          "downloadURL": "https://github.com/AbbasHayder24/Mivra-Release/releases/download/v200.0.22/MindKnit.ipa",
+          "size": 1913784
+        }
+      ],
+      "version": "200.0.22",
+      "versionDate": "2026-12-16T09:15:01Z",
+      "versionDescription": "Update ios-ipa.yml",
+      "downloadURL": "https://github.com/AbbasHayder24/Mivra-Release/releases/download/v200.0.22/MindKnit.ipa",
+      "size": 1913784
     }
   ],
   "news": []
