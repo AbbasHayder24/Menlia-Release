@@ -1,1 +1,18 @@
-
+{
+  "name": "MindKnit",
+  "identifier": "com.mindknit.studytracker.source",
+  "subtitle": "Official releases for MindKnit",
+  "apps": [
+    {
+      "name": "MindKnit",
+      "bundleIdentifier": "com.mindknit.studytracker",
+      "developerName": "AbbasHayder24",
+      "subtitle": "Offline-first study tracker and focus companion",
+      "localizedDescription": "Offline-first study tracker and focus companion.",
+      "iconURL": "https://study-tracker-904.pages.dev/image.png",
+      "tintColor": "#4A90E2",
+      "versions": []
+    }
+  ],
+  "news": []
+}
