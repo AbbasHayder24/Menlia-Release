@@ -12,12 +12,14 @@ jobs:
   update-source:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout main branch
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Wait for release asset upload
         if: github.event_name == 'release'
-        run: sleep 20
+        run: sleep 15
 
       - name: Update source.json from GitHub Releases
         env:
@@ -61,7 +63,7 @@ jobs:
               })
 
           if not versions:
-              print("No published releases with an .ipa asset found yet.")
+              print("No published releases with an .ipa asset found.")
               sys.exit(1)
 
           with open("source.json", "r", encoding="utf-8") as f:
@@ -88,4 +90,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add source.json
           git diff --staged --quiet || git commit -m "Update source.json"
-          git push
+          git push origin HEAD:main
