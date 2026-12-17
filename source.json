@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.28",
+          "date": "2026-12-17T20:11:57Z",
+          "localizedDescription": "fix(ci): restore public Menlia-Release publishing for Android and iOS",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.28/MindKnit.ipa",
+          "size": 5260981
+        },
+        {
           "version": "200.0.26",
           "date": "2026-12-17T17:44:13Z",
           "localizedDescription": "ci: use RELEASES_TOKEN secret when publishing to Menlia-Release",
@@ -27,11 +34,11 @@
           "size": 1913784
         }
       ],
-      "version": "200.0.26",
-      "versionDate": "2026-12-17T17:44:13Z",
-      "versionDescription": "ci: use RELEASES_TOKEN secret when publishing to Menlia-Release",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.26/MindKnit.ipa",
-      "size": 4566139
+      "version": "200.0.28",
+      "versionDate": "2026-12-17T20:11:57Z",
+      "versionDescription": "fix(ci): restore public Menlia-Release publishing for Android and iOS",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.28/MindKnit.ipa",
+      "size": 5260981
     }
   ],
   "news": []
