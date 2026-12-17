@@ -47,6 +47,8 @@ jobs:
           for rel in releases:
               if rel.get("draft") or rel.get("prerelease"):
                   continue
+              if str(rel.get("tag_name") or "").lower().startswith("android-"):
+                  continue
               ipa = next(
                   (a for a in rel.get("assets", []) if a["name"].lower().endswith(".ipa")),
                   None,

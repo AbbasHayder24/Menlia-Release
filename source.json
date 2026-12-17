@@ -1,16 +1,16 @@
 {
-  "name": "MindKnit",
+  "name": "Menlia",
   "identifier": "com.mindknit.studytracker.source",
-  "subtitle": "Official releases for MindKnit",
+  "subtitle": "Official releases for Menlia",
   "apps": [
     {
-      "name": "MindKnit",
+      "name": "Menlia",
       "bundleIdentifier": "com.mindknit.studytracker",
       "developerName": "AbbasHayder24",
-      "subtitle": "Offline-first study tracker and focus companion",
-      "localizedDescription": "Offline-first study tracker and focus companion.",
+      "subtitle": "Study Kit — Focus, Reader & Cards",
+      "localizedDescription": "Offline-first study kit with Pomodoro timer, PDF reader, Menlia Cards (FSRS), exams organizer, Saved Messages, and study halls.",
       "iconURL": "https://study-tracker-904.pages.dev/image.png",
-      "tintColor": "#4A90E2",
+      "tintColor": "#181D24",
       "versions": [
         {
           "version": "200.0.22",
