@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.42",
+          "date": "2026-12-18T21:26:17Z",
+          "localizedDescription": "update MenliaNativePDFReader.swift",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.42/MindKnit.ipa",
+          "size": 5447652
+        },
+        {
           "version": "200.0.41",
           "date": "2026-12-18T21:16:33Z",
           "localizedDescription": "update MenliaNativePDFReader.swift",
@@ -116,20 +123,13 @@
           "localizedDescription": "ci: use RELEASES_TOKEN secret when publishing to Menlia-Release",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.26/MindKnit.ipa",
           "size": 4566139
-        },
-        {
-          "version": "200.0.22",
-          "date": "2026-12-16T09:15:01Z",
-          "localizedDescription": "Update ios-ipa.yml",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.22/MindKnit.ipa",
-          "size": 1913784
         }
       ],
-      "version": "200.0.41",
-      "versionDate": "2026-12-18T21:16:33Z",
+      "version": "200.0.42",
+      "versionDate": "2026-12-18T21:26:17Z",
       "versionDescription": "update MenliaNativePDFReader.swift",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.41/MindKnit.ipa",
-      "size": 5443610
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.42/MindKnit.ipa",
+      "size": 5447652
     }
   ],
   "news": []
