@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.36",
+          "date": "2026-12-18T19:24:35Z",
+          "localizedDescription": "Improve the reader",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.36/MindKnit.ipa",
+          "size": 5199037
+        },
+        {
           "version": "200.0.35",
           "date": "2026-12-18T19:08:18Z",
           "localizedDescription": "New Changes",
@@ -83,11 +90,11 @@
           "size": 1913784
         }
       ],
-      "version": "200.0.35",
-      "versionDate": "2026-12-18T19:08:18Z",
-      "versionDescription": "New Changes",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.35/MindKnit.ipa",
-      "size": 5189672
+      "version": "200.0.36",
+      "versionDate": "2026-12-18T19:24:35Z",
+      "versionDescription": "Improve the reader",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.36/MindKnit.ipa",
+      "size": 5199037
     }
   ],
   "news": []
