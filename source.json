@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.46",
+          "date": "2026-12-19T07:49:23Z",
+          "localizedDescription": "update MenliaNativePDFReader.swift",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.46/MindKnit.ipa",
+          "size": 5472261
+        },
+        {
           "version": "200.0.45",
           "date": "2026-12-19T07:43:20Z",
           "localizedDescription": "update MenliaNativePDFReader.swift",
@@ -130,20 +137,13 @@
           "localizedDescription": "feat(focus,reader,android): redesign compact Focus popup, clean up Challenge tab, and add Android Dynamic Island pill",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.29/MindKnit.ipa",
           "size": 5266531
-        },
-        {
-          "version": "200.0.28",
-          "date": "2026-12-17T20:11:57Z",
-          "localizedDescription": "fix(ci): restore public Menlia-Release publishing for Android and iOS",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.28/MindKnit.ipa",
-          "size": 5260981
         }
       ],
-      "version": "200.0.45",
-      "versionDate": "2026-12-19T07:43:20Z",
+      "version": "200.0.46",
+      "versionDate": "2026-12-19T07:49:23Z",
       "versionDescription": "update MenliaNativePDFReader.swift",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.45/MindKnit.ipa",
-      "size": 5472128
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.46/MindKnit.ipa",
+      "size": 5472261
     }
   ],
   "news": []
