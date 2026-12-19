@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.54",
+          "date": "2026-12-19T20:36:10Z",
+          "localizedDescription": "fix(expo): add expo-asset dependency for Metro bundling",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.54/MindKnit.ipa",
+          "size": 8440471
+        },
+        {
           "version": "200.0.53",
           "date": "2026-12-19T18:56:17Z",
           "localizedDescription": "update",
@@ -181,11 +188,11 @@
           "size": 5264783
         }
       ],
-      "version": "200.0.53",
-      "versionDate": "2026-12-19T18:56:17Z",
-      "versionDescription": "update",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.53/MindKnit.ipa",
-      "size": 5542010
+      "version": "200.0.54",
+      "versionDate": "2026-12-19T20:36:10Z",
+      "versionDescription": "fix(expo): add expo-asset dependency for Metro bundling",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.54/MindKnit.ipa",
+      "size": 8440471
     }
   ],
   "news": []
