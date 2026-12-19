@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.44",
+          "date": "2026-12-19T07:17:53Z",
+          "localizedDescription": "update",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.44/MindKnit.ipa",
+          "size": 5465350
+        },
+        {
           "version": "200.0.43",
           "date": "2026-12-18T21:39:58Z",
           "localizedDescription": "update MenliaNativePDFReader.swift",
@@ -132,11 +139,11 @@
           "size": 4566139
         }
       ],
-      "version": "200.0.43",
-      "versionDate": "2026-12-18T21:39:58Z",
-      "versionDescription": "update MenliaNativePDFReader.swift",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.43/MindKnit.ipa",
-      "size": 5449689
+      "version": "200.0.44",
+      "versionDate": "2026-12-19T07:17:53Z",
+      "versionDescription": "update",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.44/MindKnit.ipa",
+      "size": 5465350
     }
   ],
   "news": []
