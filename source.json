@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.57",
+          "date": "2026-12-20T20:13:09Z",
+          "localizedDescription": "feat(expo): enable OTA updates, secret-injected Firebase keys, library tree & subject inheritance, reader polish, time scrubber, and tag-challenge parity",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.57/MindKnit.ipa",
+          "size": 9404280
+        },
+        {
           "version": "200.0.56",
           "date": "2026-12-19T21:49:24Z",
           "localizedDescription": "fix(expo): resolve Firestore TS2345 typecheck error in groupsSync",
@@ -186,20 +193,13 @@
           "localizedDescription": "2",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.32/MindKnit.ipa",
           "size": 5314542
-        },
-        {
-          "version": "200.0.31",
-          "date": "2026-12-18T16:17:53Z",
-          "localizedDescription": "New Update",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.31/MindKnit.ipa",
-          "size": 5268830
         }
       ],
-      "version": "200.0.56",
-      "versionDate": "2026-12-19T21:49:24Z",
-      "versionDescription": "fix(expo): resolve Firestore TS2345 typecheck error in groupsSync",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.56/MindKnit.ipa",
-      "size": 8854803
+      "version": "200.0.57",
+      "versionDate": "2026-12-20T20:13:09Z",
+      "versionDescription": "feat(expo): enable OTA updates, secret-injected Firebase keys, library tree & subject inheritance, reader polish, time scrubber, and tag-challenge parity",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.57/MindKnit.ipa",
+      "size": 9404280
     }
   ],
   "news": []
