@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.61",
+          "date": "2026-12-20T21:43:13Z",
+          "localizedDescription": "fix(ota): enable production channel delivery and auto-apply updates on resume",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.61/MindKnit.ipa",
+          "size": 9471208
+        },
+        {
           "version": "200.0.60",
           "date": "2026-12-20T21:01:17Z",
           "localizedDescription": "ci: speed up GitHub Actions and fix OTA and altstore publish failures",
@@ -186,20 +193,13 @@
           "localizedDescription": "Improve the reader",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.36/MindKnit.ipa",
           "size": 5199037
-        },
-        {
-          "version": "200.0.35",
-          "date": "2026-12-18T19:08:18Z",
-          "localizedDescription": "New Changes",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.35/MindKnit.ipa",
-          "size": 5189672
         }
       ],
-      "version": "200.0.60",
-      "versionDate": "2026-12-20T21:01:17Z",
-      "versionDescription": "ci: speed up GitHub Actions and fix OTA and altstore publish failures",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.60/MindKnit.ipa",
-      "size": 9455686
+      "version": "200.0.61",
+      "versionDate": "2026-12-20T21:43:13Z",
+      "versionDescription": "fix(ota): enable production channel delivery and auto-apply updates on resume",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.61/MindKnit.ipa",
+      "size": 9471208
     }
   ],
   "news": []
