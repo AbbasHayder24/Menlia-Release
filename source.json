@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.59",
+          "date": "2026-12-20T20:47:50Z",
+          "localizedDescription": "feat(reader,library): upgrade PDF reader, library, and import flow to Goodnotes-level UX",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.59/MindKnit.ipa",
+          "size": 9455687
+        },
+        {
           "version": "200.0.58",
           "date": "2026-12-20T20:35:55Z",
           "localizedDescription": "feat(expo): add smooth keep-alive tab transitions, responsive layouts, and Expo Web deployment",
@@ -186,20 +193,13 @@
           "localizedDescription": "New Changes",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.34/MindKnit.ipa",
           "size": 5319057
-        },
-        {
-          "version": "200.0.33",
-          "date": "2026-12-18T17:52:17Z",
-          "localizedDescription": "New Update",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.33/MindKnit.ipa",
-          "size": 5318934
         }
       ],
-      "version": "200.0.58",
-      "versionDate": "2026-12-20T20:35:55Z",
-      "versionDescription": "feat(expo): add smooth keep-alive tab transitions, responsive layouts, and Expo Web deployment",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.58/MindKnit.ipa",
-      "size": 9411622
+      "version": "200.0.59",
+      "versionDate": "2026-12-20T20:47:50Z",
+      "versionDescription": "feat(reader,library): upgrade PDF reader, library, and import flow to Goodnotes-level UX",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.59/MindKnit.ipa",
+      "size": 9455687
     }
   ],
   "news": []
