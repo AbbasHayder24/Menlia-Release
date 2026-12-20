@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.60",
+          "date": "2026-12-20T21:01:17Z",
+          "localizedDescription": "ci: speed up GitHub Actions and fix OTA and altstore publish failures",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.60/MindKnit.ipa",
+          "size": 9455686
+        },
+        {
           "version": "200.0.59",
           "date": "2026-12-20T20:47:50Z",
           "localizedDescription": "feat(reader,library): upgrade PDF reader, library, and import flow to Goodnotes-level UX",
@@ -186,20 +193,13 @@
           "localizedDescription": "New Changes",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.35/MindKnit.ipa",
           "size": 5189672
-        },
-        {
-          "version": "200.0.34",
-          "date": "2026-12-18T18:35:02Z",
-          "localizedDescription": "New Changes",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.34/MindKnit.ipa",
-          "size": 5319057
         }
       ],
-      "version": "200.0.59",
-      "versionDate": "2026-12-20T20:47:50Z",
-      "versionDescription": "feat(reader,library): upgrade PDF reader, library, and import flow to Goodnotes-level UX",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.59/MindKnit.ipa",
-      "size": 9455687
+      "version": "200.0.60",
+      "versionDate": "2026-12-20T21:01:17Z",
+      "versionDescription": "ci: speed up GitHub Actions and fix OTA and altstore publish failures",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.60/MindKnit.ipa",
+      "size": 9455686
     }
   ],
   "news": []
