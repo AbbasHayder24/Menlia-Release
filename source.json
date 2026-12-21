@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.63",
+          "date": "2026-12-21T11:36:28Z",
+          "localizedDescription": "feat(reader): upgrade PDF reader and library UX to Goodnotes level",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.63/MindKnit.ipa",
+          "size": 9503818
+        },
+        {
           "version": "200.0.62",
           "date": "2026-12-20T22:07:45Z",
           "localizedDescription": "ci: publish Android APK alongside iOS IPA in the Latest Menlia-Release",
@@ -186,20 +193,13 @@
           "localizedDescription": "New update",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.38/MindKnit.ipa",
           "size": 5427636
-        },
-        {
-          "version": "200.0.37",
-          "date": "2026-12-18T19:58:56Z",
-          "localizedDescription": "Pdf update",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.37/MindKnit.ipa",
-          "size": 5413406
         }
       ],
-      "version": "200.0.62",
-      "versionDate": "2026-12-20T22:07:45Z",
-      "versionDescription": "ci: publish Android APK alongside iOS IPA in the Latest Menlia-Release",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.62/MindKnit.ipa",
-      "size": 9471208
+      "version": "200.0.63",
+      "versionDate": "2026-12-21T11:36:28Z",
+      "versionDescription": "feat(reader): upgrade PDF reader and library UX to Goodnotes level",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.63/MindKnit.ipa",
+      "size": 9503818
     }
   ],
   "news": []
