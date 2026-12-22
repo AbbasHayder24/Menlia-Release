@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "200.0.64",
+          "date": "2026-12-22T12:44:19Z",
+          "localizedDescription": "تحسين",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.64/MindKnit.ipa",
+          "size": 9503492
+        },
+        {
           "version": "200.0.63",
           "date": "2026-12-21T11:36:28Z",
           "localizedDescription": "feat(reader): upgrade PDF reader and library UX to Goodnotes level",
@@ -186,20 +193,13 @@
           "localizedDescription": "update MenliaNativePDFReader.swift",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.39/MindKnit.ipa",
           "size": 5426906
-        },
-        {
-          "version": "200.0.38",
-          "date": "2026-12-18T20:21:45Z",
-          "localizedDescription": "New update",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.38/MindKnit.ipa",
-          "size": 5427636
         }
       ],
-      "version": "200.0.63",
-      "versionDate": "2026-12-21T11:36:28Z",
-      "versionDescription": "feat(reader): upgrade PDF reader and library UX to Goodnotes level",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.63/MindKnit.ipa",
-      "size": 9503818
+      "version": "200.0.64",
+      "versionDate": "2026-12-22T12:44:19Z",
+      "versionDescription": "تحسين",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.64/MindKnit.ipa",
+      "size": 9503492
     }
   ],
   "news": []
