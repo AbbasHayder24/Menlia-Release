@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-23T19:39:56Z",
+          "localizedDescription": "bug fix",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.2/MindKnit.ipa",
+          "size": 9272479
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-23T17:44:06Z",
           "localizedDescription": "Use npm install --prefer-offline instead of npm ci in expo.yml",
@@ -179,20 +186,13 @@
           "localizedDescription": "update MenliaNativePDFReader.swift",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.43/MindKnit.ipa",
           "size": 5449689
-        },
-        {
-          "version": "200.0.42",
-          "date": "2026-12-18T21:26:17Z",
-          "localizedDescription": "update MenliaNativePDFReader.swift",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.42/MindKnit.ipa",
-          "size": 5447652
         }
       ],
-      "version": "1.0.1",
-      "versionDate": "2026-12-23T17:44:06Z",
-      "versionDescription": "Use npm install --prefer-offline instead of npm ci in expo.yml",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.1/MindKnit.ipa",
-      "size": 9264750
+      "version": "1.0.2",
+      "versionDate": "2026-12-23T19:39:56Z",
+      "versionDescription": "bug fix",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.2/MindKnit.ipa",
+      "size": 9272479
     }
   ],
   "news": []
