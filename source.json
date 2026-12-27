@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "1.0.6",
+          "date": "2026-12-27T13:45:40Z",
+          "localizedDescription": "Fix iOS build errors and release 1.0.6",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.6/MindKnit.ipa",
+          "size": 9341533
+        },
+        {
           "version": "1.0.4",
           "date": "2026-12-26T11:36:02Z",
           "localizedDescription": "refactor: merge menlia-expo into repository root",
@@ -188,11 +195,11 @@
           "size": 5472128
         }
       ],
-      "version": "1.0.4",
-      "versionDate": "2026-12-26T11:36:02Z",
-      "versionDescription": "refactor: merge menlia-expo into repository root",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.4/MindKnit.ipa",
-      "size": 9273303
+      "version": "1.0.6",
+      "versionDate": "2026-12-27T13:45:40Z",
+      "versionDescription": "Fix iOS build errors and release 1.0.6",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.6/MindKnit.ipa",
+      "size": 9341533
     }
   ],
   "news": []
