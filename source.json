@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "1.0.7",
+          "date": "2026-12-27T14:23:51Z",
+          "localizedDescription": "fix(ios): pdf reader crash, rtl sidebar, widget plist; move manage subjects modal to focus",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.7/MindKnit.ipa",
+          "size": 9344802
+        },
+        {
           "version": "1.0.6",
           "date": "2026-12-27T13:45:40Z",
           "localizedDescription": "Fix iOS build errors and release 1.0.6",
@@ -195,11 +202,11 @@
           "size": 5472128
         }
       ],
-      "version": "1.0.6",
-      "versionDate": "2026-12-27T13:45:40Z",
-      "versionDescription": "Fix iOS build errors and release 1.0.6",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.6/MindKnit.ipa",
-      "size": 9341533
+      "version": "1.0.7",
+      "versionDate": "2026-12-27T14:23:51Z",
+      "versionDescription": "fix(ios): pdf reader crash, rtl sidebar, widget plist; move manage subjects modal to focus",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.7/MindKnit.ipa",
+      "size": 9344802
     }
   ],
   "news": []
