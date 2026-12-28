@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "1.0.9",
+          "date": "2026-12-28T14:40:24Z",
+          "localizedDescription": "Menlia iOS v1.0.9",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.9/MindKnit.ipa",
+          "size": 9454315
+        },
+        {
           "version": "1.0.8",
           "date": "2026-12-28T14:12:00Z",
           "localizedDescription": "chore(release): v1.0.8 reader, library, and app updates",
@@ -193,20 +200,13 @@
           "localizedDescription": "update MenliaNativePDFReader.swift",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.47/MindKnit.ipa",
           "size": 5474803
-        },
-        {
-          "version": "200.0.46",
-          "date": "2026-12-19T07:49:23Z",
-          "localizedDescription": "update MenliaNativePDFReader.swift",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.46/MindKnit.ipa",
-          "size": 5472261
         }
       ],
-      "version": "1.0.8",
-      "versionDate": "2026-12-28T14:12:00Z",
-      "versionDescription": "chore(release): v1.0.8 reader, library, and app updates",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.8/MindKnit.ipa",
-      "size": 9452803
+      "version": "1.0.9",
+      "versionDate": "2026-12-28T14:40:24Z",
+      "versionDescription": "Menlia iOS v1.0.9",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.9/MindKnit.ipa",
+      "size": 9454315
     }
   ],
   "news": []
