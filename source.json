@@ -13,6 +13,13 @@
       "tintColor": "#181D24",
       "versions": [
         {
+          "version": "1.0.8",
+          "date": "2026-12-28T14:12:00Z",
+          "localizedDescription": "chore(release): v1.0.8 reader, library, and app updates",
+          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.8/MindKnit.ipa",
+          "size": 9452803
+        },
+        {
           "version": "1.0.7",
           "date": "2026-12-27T14:23:51Z",
           "localizedDescription": "fix(ios): pdf reader crash, rtl sidebar, widget plist; move manage subjects modal to focus",
@@ -193,20 +200,13 @@
           "localizedDescription": "update MenliaNativePDFReader.swift",
           "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.46/MindKnit.ipa",
           "size": 5472261
-        },
-        {
-          "version": "200.0.45",
-          "date": "2026-12-19T07:43:20Z",
-          "localizedDescription": "update MenliaNativePDFReader.swift",
-          "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v200.0.45/MindKnit.ipa",
-          "size": 5472128
         }
       ],
-      "version": "1.0.7",
-      "versionDate": "2026-12-27T14:23:51Z",
-      "versionDescription": "fix(ios): pdf reader crash, rtl sidebar, widget plist; move manage subjects modal to focus",
-      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.7/MindKnit.ipa",
-      "size": 9344802
+      "version": "1.0.8",
+      "versionDate": "2026-12-28T14:12:00Z",
+      "versionDescription": "chore(release): v1.0.8 reader, library, and app updates",
+      "downloadURL": "https://github.com/AbbasHayder24/Menlia-Release/releases/download/v1.0.8/MindKnit.ipa",
+      "size": 9452803
     }
   ],
   "news": []
